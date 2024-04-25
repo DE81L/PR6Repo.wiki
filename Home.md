@@ -26,7 +26,7 @@ curl -I -X GET
 "https://api.openweathermap.org/data/2.5/surfreport?zip=95050&appid=fd4698c940c6d1da602a70ac34f0b147&units=imperial&days=2"
 ```
 
-## Sample response
+## Sample response приветик
 
 ```json
 {
